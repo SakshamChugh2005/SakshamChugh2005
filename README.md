@@ -1,29 +1,34 @@
-# Saksham Chugh
+# Hi, I'm Saksham Chugh 👋
 
-2nd-year B.Tech Computer Science & Engineering student at KIIT University (2025–2029). Focused on machine learning engineering, algorithmic problem-solving, and building clean, practical software.
+B.Tech CSE sophomore at **KIIT University** (2025–2029) & Data Annotator at the **AI/ML Lab, IIT Patna** — building practical **FinTech / Applied AI** systems, production-style Python microservices, and real-world Android apps.
 
----
-
-### Current Focus
-
-* **Machine Learning & NLP:** End-to-end tabular modeling, leakage-free validation pipelines, imbalanced classification, financial sentiment analysis, and error analysis (`scikit-learn`, `pandas`, `numpy`, `matplotlib`).
-* **Algorithms & Core CS:** Data structures, discrete mathematics, digital systems, and competitive programming in C++.
-* **Applied Software & Research Track:** Shipping offline-first utility apps and preparing foundational CS/math depth for AI/ML internships and IIIT-H LEEE 2027.
+- 🔭 **Focus:** Machine Learning, NLP, Hybrid RAG, FastAPI, and C++ DSA
+- 💼 **Currently:** Evaluating spoken dialogue models (Emotional Appropriateness & Semantic Quality) at IIT Patna AI/ML Lab
+- 🎤 **Beyond code:** Co-Lead (Content Writing) at **Kalliope** & Scriptwriter/Anchor at **Khwaishein** (KIIT University)
+- 📍 **Based in:** Bhubaneswar / Bhopal, India
 
 ---
 
-### Featured Work
+### Featured Projects
 
-* **[financial-sentiment-nlp](https://github.com/SakshamChugh2005/financial-sentiment-nlp)** — End-to-end NLP project for financial sentiment classification, progressing from classical baselines to refined modeling and evaluation.
-* **[credit-default-risk-ml](https://github.com/SakshamChugh2005/credit-default-risk-ml)** — End-to-end binary classification pipeline on 150,000 credit records (6.68% default rate) featuring domain-driven feature engineering, leak-free preprocessing, 5-fold stratified cross-validation, out-of-fold threshold optimization, and false-negative error analysis (`0.8689` ROC-AUC, `0.4065` PR-AUC).
-* **[prime-motors-crm-android](https://github.com/SakshamChugh2005/prime-motors-crm-android)** — Offline-first native Android CRM built in Kotlin for a tyre retail business to capture incoming/outgoing/missed calls (`BroadcastReceiver` + `CallLog`), extract customer numbers from Justdial/CEAT enquiry SMS alerts via regex, store leads in SQLite, schedule exact `AlarmManager` follow-ups, and trigger one-tap WhatsApp templates.
-* **[StudyOS](https://github.com/SakshamChugh2005/StudyOS)** — Modular Python CLI task and study-session tracker (CS50P Final Project) built with structured JSON persistence and clean state management.
+- **[`financial-filings-rag`](https://github.com/SakshamChugh2005/financial-filings-rag)** — Grounded SEC Form 10-K retrieval microservice combining **BM25**, **FAISS** (`all-MiniLM-L6-v2`, `IndexFlatIP`), and **Reciprocal Rank Fusion (RRF, k=60)**. Hit **100% Recall@3 & Recall@5** on a 10-question Apple FY26 10-K gold eval set (480 overlapping chunks, 123 pages). Served via **FastAPI** with Pydantic validation, disk-cached indexing, and `pytest`.
+- **[`financial-sentiment-nlp`](https://github.com/SakshamChugh2005/financial-sentiment-nlp)** — Financial sentiment classification pipeline benchmarking a sparse **TF-IDF** baseline against **DistilBERT**, deployed as a validated **FastAPI** + `pytest` microservice.
+- **[`credit-default-risk-ml`](https://github.com/SakshamChugh2005/credit-default-risk-ml)** — End-to-end credit default risk modeling on imbalanced tabular borrower data (`HistGradientBoostingClassifier`, leakage prevention, threshold & error analysis).
+- **[`prime-motors-crm-android`](https://github.com/SakshamChugh2005/prime-motors-crm-android)** — Android lead-management and follow-up app built for **CEAT Shoppe - Prime Motors** (Bhopal), featuring automated lead source tagging, daily morning/end-of-day summary notifications, 6-month wheel alignment reminders, backup/export, and 1-tap Google Review templates.
+- **[`StudyOS`](https://github.com/SakshamChugh2005/StudyOS)** — Python CLI productivity tracker for coursework and study consistency.
 
 ---
 
 ### Tech Stack
 
-* **Languages:** Python, C++, Kotlin, SQL, Bash
-* **ML & Data:** Scikit-learn, NumPy, Pandas, Matplotlib
-* **Mobile & Storage:** Android SDK, SQLite
-* **Tools & Environment:** Git, GitHub, Linux (Ubuntu), VS Code, Android Studio
+- **Languages:** Python, C++, Java, SQL, LaTeX
+- **AI / ML / IR:** scikit-learn, HistGradientBoosting, Transformers (DistilBERT), Sentence-Transformers, FAISS, BM25, RRF, TF-IDF, PyMuPDF
+- **Backend & Mobile:** FastAPI, Pydantic, Uvicorn, pytest, Android (Java/XML)
+- **Tools:** Git, GitHub, Ubuntu Linux, Pandas, NumPy
+
+---
+
+### Connect
+
+- **LinkedIn:** [linkedin.com/in/sakshamchugh2005](https://www.linkedin.com/in/sakshamchugh2005/)
+- **GitHub:** [github.com/SakshamChugh2005](https://github.com/SakshamChugh2005)
